@@ -53,8 +53,8 @@
       "pkg": "eu.kanade.tachiyomi.extension.es.manhwalatino",
       "apk": "es-manhwalatino-release.apk",
       "lang": "es",
-      "code": 12,
-      "version": "1.4.12",
+      "code": 13,
+      "version": "1.4.13",
       "nsfw": 0,
       "hasReadme": 0,
       "hasChangelog": 0,
@@ -66,8 +66,8 @@
           "baseUrl": "https://manhwalatino.lat"
         }
       ],
-      "hash": "a73f4a0c98275f6adecd337d7c8011fcc8e6abe9954835c1ae3bd1708f26c623",
-      "size": 760.64
+      "hash": "f5b41a30556a5cd0d0df4bed1c314367bede6e5536338953c92c2bad23f20185",
+      "size": 16.65
     },
     {
       "name": "MiauScan",
@@ -139,8 +139,8 @@
       "pkg": "eu.kanade.tachiyomi.extension.es.rnscanlation",
       "apk": "es-rnscanlation-release.apk",
       "lang": "es",
-      "code": 13,
-      "version": "1.4.13",
+      "code": 14,
+      "version": "1.4.14",
       "nsfw": 0,
       "hasReadme": 0,
       "hasChangelog": 0,
@@ -152,7 +152,7 @@
           "baseUrl": "https://rncalation.online"
         }
       ],
-      "hash": "ffacdcf0812cb80cd4e4561e994e1599a832529cff77a719c7f02f2bb1e576ac",
+      "hash": "c30af81186e3cd8d112f3d2c0e6af3189fc9a49a6ec038df7dc9c548e4df8c19",
       "size": 20.65
     },
     {
