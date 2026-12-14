@@ -656,8 +656,8 @@
           "iconUrl": "https://raw.githubusercontent.com/YomoriDev/extensions/repo/icon/eu.kanade.tachiyomi.extension.es.manhwaweb.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 106019,
-        "versionName": "1.6.19",
+        "versionCode": 106020,
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -668,10 +668,10 @@
           }
         ],
         "apk": "es-manhwaweb-release.apk",
-        "code": 106019,
-        "version": "1.6.19",
-        "hash": "8fea58c3ca35ac5a78a0689f1d3b1134d60e89b8ec650be9222d6b1f697bc8e8",
-        "size": 678.87
+        "code": 106020,
+        "version": "1.6.20",
+        "hash": "18e0a6b10daca8d662330a33453e666aa829924ba838cbbf4164dea5fbc2cfe1",
+        "size": 24.7
       },
       {
         "name": "SamuraiScan",
