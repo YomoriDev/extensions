@@ -19,3 +19,4 @@ rootProject.name = "yomori-manga-extensions"
 
 include(":rnscanlation")
 include(":mhscans")
+include(":manhwalatino")

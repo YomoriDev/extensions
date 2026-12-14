@@ -11,10 +11,10 @@ android {
         applicationId = "eu.kanade.tachiyomi.extension.es.rnscanlation"
         minSdk = 26
         targetSdk = 36
-        // Must be higher than the published one (12) for the app to offer the update
-        versionCode = 13
+        // Must be higher than the published one (13) for the app to offer the update
+        versionCode = 14
         // "1.4.x": the part before the last dot is the extension lib version the app checks
-        versionName = "1.4.13"
+        versionName = "1.4.14"
     }
 
     buildTypes {

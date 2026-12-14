@@ -21,7 +21,7 @@ echo 3. Guardando el cambio en git...
 cd /d "%~dp0.."
 for /f "delims=" %%b in ('git branch --show-current') do set WORK=%%b
 git add manga-extensions apk dist index.json repo.json
-git commit -m "fix(rnscanlation): v1.4.13 - cover from the comic folder, rate limit and retry on HTTP 429"
+git commit -m "fix(rnscanlation): v1.4.14 - explain the ad page instead of "no pages found""
 
 echo.
 echo 4. Subiendo a GitHub: main y repo (la rama que lee ZENTU)...
@@ -30,6 +30,9 @@ git merge --no-edit %WORK%
 if errorlevel 1 goto fail
 git push origin main
 git checkout repo
+git fetch origin
+git merge --no-edit origin/repo
+if errorlevel 1 goto fail
 git merge --no-edit main
 if errorlevel 1 goto fail
 git push origin repo

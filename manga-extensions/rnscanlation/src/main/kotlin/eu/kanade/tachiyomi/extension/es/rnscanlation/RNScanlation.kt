@@ -181,6 +181,9 @@ class RNScanlation : ParsedHttpSource() {
 
     override fun pageListParse(document: Document): List<Page> {
         checkVerification(document)
+        if (document.getElementById("rk_redirect") != null) {
+            throw Exception("RN pide pasar su página de anuncios: abre el capítulo en WebView, espera y vuelve a intentar")
+        }
         return document.select("img.page-img")
             .map { it.imageUrl() }
             .filter { it.isNotBlank() }
