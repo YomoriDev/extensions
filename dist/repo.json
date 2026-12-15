@@ -670,8 +670,8 @@
       "pkg": "eu.kanade.tachiyomi.extension.es.manhwaweb",
       "apk": "es-manhwaweb-release.apk",
       "lang": "es",
-      "code": 106020,
-      "version": "1.6.20",
+      "code": 106021,
+      "version": "1.6.21",
       "nsfw": 0,
       "hasReadme": 0,
       "hasChangelog": 0,
@@ -683,10 +683,10 @@
           "baseUrl": "https://manhwaweb.com"
         }
       ],
-      "hash": "18e0a6b10daca8d662330a33453e666aa829924ba838cbbf4164dea5fbc2cfe1",
+      "hash": "553ad4a8c55a33ae715833600f8875fb1db4dd787079b23ac3f87e813a0bc627",
       "size": 24.7,
-      "versionCode": 106019,
-      "versionName": "1.6.19"
+      "versionCode": 106021,
+      "versionName": "1.6.21"
     },
     {
       "name": "SamuraiScan",

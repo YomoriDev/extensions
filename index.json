@@ -656,8 +656,8 @@
           "iconUrl": "https://raw.githubusercontent.com/YomoriDev/extensions/repo/icon/eu.kanade.tachiyomi.extension.es.manhwaweb.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 106020,
-        "versionName": "1.6.20",
+        "versionCode": 106021,
+        "versionName": "1.6.21",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -668,9 +668,9 @@
           }
         ],
         "apk": "es-manhwaweb-release.apk",
-        "code": 106020,
-        "version": "1.6.20",
-        "hash": "18e0a6b10daca8d662330a33453e666aa829924ba838cbbf4164dea5fbc2cfe1",
+        "code": 106021,
+        "version": "1.6.21",
+        "hash": "553ad4a8c55a33ae715833600f8875fb1db4dd787079b23ac3f87e813a0bc627",
         "size": 24.7
       },
       {
