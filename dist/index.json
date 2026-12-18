@@ -95,8 +95,8 @@
           "iconUrl": "https://raw.githubusercontent.com/YomoriDev/extensions/repo/icon/eu.kanade.tachiyomi.extension.es.olympusscanlation.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 17,
-        "versionName": "1.4.17",
+        "versionCode": 18,
+        "versionName": "1.4.18",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -107,10 +107,10 @@
           }
         ],
         "apk": "es-olympusscanlation-release.apk",
-        "code": 17,
-        "version": "1.4.17",
-        "hash": "a1243fe9b536f118bb432afc307b375fef48e8f9a5ea24520cb217b4b535bde4",
-        "size": 757.21
+        "code": 18,
+        "version": "1.4.18",
+        "hash": "bbbd96c476587bff2932a70b23cde48d661d986e619ca3a15c1e05262ba2fa6c",
+        "size": 44.7
       },
       {
         "name": "Plot Twist No Fansub",
