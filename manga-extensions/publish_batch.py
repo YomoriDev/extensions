@@ -17,7 +17,7 @@ SOURCE_REPO = os.path.abspath(os.path.join(HERE, ".."))
 REPO_DIR = os.path.abspath(os.path.join(SOURCE_REPO, "..", "ext-repo"))
 KEYSTORE = os.path.join(SOURCE_REPO, "yomori-extension.keystore")
 FINGERPRINT = "ffdd82d14d32b14c510a896f2143132b9d58df8b27a9fd4e65ce77175084ebac"
-MODULES = ["rnscanlation", "manhwalatino"]
+MODULES = ["olympusscanlation"]
 
 
 def build_tools():
@@ -84,11 +84,18 @@ def publish(module, signed):
             if ext["packageName"] == package:
                 ext["versionCode"] = str(code) if isinstance(ext.get("versionCode"), str) else code
                 ext["versionName"] = version
+                # Some entries also carry the legacy fields; keep them in step with the new file
+                for key, value in (("code", code), ("version", version), ("hash", sha), ("size", size_kb)):
+                    if key in ext:
+                        ext[key] = value
 
     def bump_legacy(data):
         for ext in data.get("extensions", []):
             if ext.get("pkg") == package:
                 ext.update({"code": code, "version": version, "hash": sha, "size": size_kb})
+                for key, value in (("versionCode", code), ("versionName", version)):
+                    if key in ext:
+                        ext[key] = value
 
     for path in ("index.json", os.path.join("dist", "index.json")):
         update_json(path, bump_index)

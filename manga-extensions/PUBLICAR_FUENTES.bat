@@ -3,11 +3,11 @@ title Yomori - Publicar fuentes
 cd /d "%~dp0"
 
 echo ======================================================================
-echo   Publicar RN Scanlation y Manhwa Latino
+echo   Publicar Olympus
 echo ======================================================================
 echo.
 echo 1. Compilando...
-call gradlew.bat :rnscanlation:assembleRelease :manhwalatino:assembleRelease -q
+call gradlew.bat :olympusscanlation:assembleRelease -q
 if errorlevel 1 goto fail
 
 echo.
